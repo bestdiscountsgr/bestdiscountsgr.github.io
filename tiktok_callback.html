@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Discounts GR – TikTok</title>
+<style>body{font-family:Arial,sans-serif;background:#1b0f2e;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;text-align:center}
+.c{background:#2a1847;padding:32px 28px;border-radius:16px;max-width:420px}h1{font-size:22px}p{color:#ddd}</style></head><body><div class="c">
+<img src="logo.png" width="90" style="border-radius:50%"><h1 id="t">Σύνδεση με TikTok…</h1><p id="m"></p></div>
+<script>
+var q=new URLSearchParams(location.search);
+if(q.get('error')){document.getElementById('t').textContent='Η σύνδεση ακυρώθηκε';document.getElementById('m').textContent=q.get('error_description')||q.get('error');}
+else if(q.get('code')){document.getElementById('t').textContent='✅ Ο λογαριασμός TikTok συνδέθηκε';document.getElementById('m').textContent='Επιστροφή στο Best Discounts GR Publisher…';
+setTimeout(function(){location.href='http://localhost:8765/callback?code='+encodeURIComponent(q.get('code'))+'&state='+encodeURIComponent(q.get('state')||'')},1200);}
+</script></body></html>
